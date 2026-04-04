@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+redis
+pymongo
+python-jose
+passlib[bcrypt]
+bcrypt>=4.0.0,<4.1
+python-dotenv
